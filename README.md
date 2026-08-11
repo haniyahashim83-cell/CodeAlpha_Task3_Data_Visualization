@@ -1,57 +1,54 @@
-# CodeAlpha Task 3 - Data Visualization
+# CodeAlpha Task 3 – Data Visualization
 
-## Project Overview
+## 📊 Project Overview
 
-This project is part of my Data Analytics Internship at CodeAlpha.
+This project is part of the **CodeAlpha Data Analytics Internship – Task 3: Data Visualization**.
 
-The objective of this task is to analyze and visualize the Netflix dataset using Python. Different visualizations were created to understand trends and patterns in Netflix content.
+The objective of this task is to transform the Netflix Titles dataset into meaningful visualizations using Python. The visualizations help identify patterns, trends, and characteristics of Netflix's movies and TV shows.
 
-## Dataset
+The project uses **Pandas, Matplotlib, and Seaborn** to analyze and visualize the dataset.
 
-The project uses the Netflix Titles dataset, which contains information about movies and TV shows available on Netflix.
+---
 
-Important columns include:
-- Title
+## 🎯 Objectives
+
+The main objectives of this project are:
+
+- To explore the Netflix Titles dataset visually.
+- To compare Movies and TV Shows available on Netflix.
+- To analyze Netflix content added over the years.
+- To identify the countries contributing the most content.
+- To identify the most common genres.
+- To analyze content ratings.
+- To study the distribution of content by release year.
+- To analyze the duration of Netflix movies.
+- To communicate important findings through visualizations and insights.
+
+---
+
+## 📁 Dataset
+
+The project uses the **Netflix Titles Dataset**.
+
+The dataset contains information about Netflix movies and TV shows, including:
+
+- Show ID
 - Type
+- Title
 - Director
+- Cast
 - Country
+- Date Added
 - Release Year
 - Rating
 - Duration
 - Listed In
+- Description
 
-## Tools and Technologies
+The dataset file used in this project is:
 
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
+```text
+dataset/netflix_titles.csv
 
-## Visualizations Created
+# CodeAlpha Task 3 – Data Visualization
 
-The project includes visualizations such as:
-
-1. Distribution of Movies and TV Shows
-2. Netflix Content Added by Year
-3. Top 10 Countries by Number of Titles
-4. Other trends and patterns in the Netflix dataset
-
-## Key Insights
-
-- Netflix contains a large collection of both movies and TV shows.
-- The number of titles added to Netflix increased significantly over the years.
-- Certain countries contribute a large portion of Netflix content.
-- Data visualization helps identify trends and patterns more easily.
-
-## Files
-
-- data_visualisation.py - Python code used for data analysis and visualization.
-- netflix_titles (2).csv - Netflix dataset used for the analysis.
-
-## Learning Outcome
-
-Through this project, I gained practical experience in data cleaning, exploratory data analysis, and creating meaningful visualizations using Python.
-
-## Internship
-
-This project was completed as part of the *CodeAlpha Data Analytics Internship*.
